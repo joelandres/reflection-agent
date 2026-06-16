@@ -2,8 +2,7 @@ from typing import Annotated, List, TypedDict
 
 from dotenv import load_dotenv
 from langchain_core.messages import BaseMessage, HumanMessage
-from langgraph.graph import END, StateGraph
-from langgraph.graph import add_messages
+from langgraph.graph import END, StateGraph, add_messages
 
 load_dotenv()
 
