@@ -47,4 +47,7 @@ if __name__ == '__main__':
         "Several multi-agentic frameworks are competing for developer attention. "
         "Three interesting frameworks include LangGraph, Claude Agent SDK, and Swarms."
     )
-    graph.invoke({"messages": [inputs]})
+    res = graph.invoke({"messages": [inputs]})
+
+    for message in res["messages"]:
+        print(f"{type(message).__name__}: {message.content}\n\n")
